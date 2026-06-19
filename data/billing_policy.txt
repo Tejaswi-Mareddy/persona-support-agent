@@ -1,0 +1,5 @@
+Billing Policy
+
+Duplicate charges require manual review.
+
+Refund requests are processed within 5 business days.
